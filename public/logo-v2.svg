@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Clean, minimal bracket symbol representing code/dev -->
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#635bff"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Two angled brackets forming a diamond shape — clean, geometric, code-related -->
+  <g fill="url(#lg)">
+    <!-- Left bracket -->
+    <path d="M42 28 L26 60 L42 92 L36 92 L20 60 L36 28 Z"/>
+    <!-- Right bracket -->
+    <path d="M78 28 L94 60 L78 92 L84 92 L100 60 L84 28 Z"/>
+    <!-- Center slash connecting them -->
+    <path d="M64 28 L56 92 L60 92 L68 28 Z" opacity="0.6"/>
+  </g>
+</svg>
