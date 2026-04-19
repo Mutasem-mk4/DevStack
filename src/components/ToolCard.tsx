@@ -1,9 +1,7 @@
 "use client"
 
-import { Tool } from "@/data/tools"
-
 interface ToolCardProps {
-  tool: Tool
+  tool: any
   index?: number
 }
 

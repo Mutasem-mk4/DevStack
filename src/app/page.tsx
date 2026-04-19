@@ -402,7 +402,7 @@ export default function Home() {
                       id: tool.id,
                       name: tool.name,
                       description: tool.description || "",
-                      category: tool.category,
+                      category: tool.category as any,
                       url: tool.url,
                       logo: tool.logo || categoryEmojis[tool.category] || "🛠️",
                       dateAdded: tool.created_at,

@@ -5,7 +5,7 @@ const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || ""
 
 export const supabase = createClient(supabaseUrl, supabaseKey, {
   global: {
-    fetch: (...args) => fetch(...args),
+    fetch: fetch as any,
   },
 })
 
